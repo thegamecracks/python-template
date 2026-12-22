@@ -108,10 +108,9 @@ to be 100% sure that you actually need an upper bound.
 
 ## Creating from scratch
 
-uv already has a [great guide](https://docs.astral.sh/uv/guides/projects/) on
-how to use their own CLI to create and manage your projects. Shocker! However,
-I'll give you the first starting point on initializing your project, if you
-don't want to blindly start a repository from this template:
+If you don't want to blindly start a repository from this template, you can follow
+uv's [guide](https://docs.astral.sh/uv/guides/projects/) on bootstrapping new projects.
+Here's some hints on the project base to choose:
 
 1. Is it a tool you want to publish so others can install with
    [pipx](https://pipx.pypa.io/stable/tutorial/getting-started.html) or
