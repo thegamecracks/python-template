@@ -15,6 +15,6 @@ def hello(name: str = "python-template") -> str:
 def _create_hello_greeting(name: str) -> str:
     # Internal functions don't need docstrings
     if not isinstance(name, str):
-        raise TypeError(f"Expected name of type str, got {type(name).__name__}")
+        raise TypeError(f"Expected name of type str, got {type(name).__name__}")  # noqa: TRY003
 
     return f"Hello, {name}!"
