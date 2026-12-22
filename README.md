@@ -55,9 +55,9 @@ uv run python -c "import python_template; print(python_template.hello())"
 uv will automatically set up a virtual environment and install the project's
 dependencies for you.
 
-Use `uv add [--dev] <package>` to add dependencies
-(see [docs](https://docs.astral.sh/uv/guides/projects/#managing-dependencies)),
-and run `prek install` to install pre-commit hooks (see
+Use `uv add [--dev] <package>` to add dependencies (see
+[docs](https://docs.astral.sh/uv/guides/projects/#managing-dependencies)), and
+run `prek install` to install pre-commit hooks (see
 [Setting up pre-commit](#setting-up-pre-commit)).
 
 ## Running tests
@@ -96,8 +96,8 @@ for configuring Trusted Publishing with GitHub.
 
 <https://docs.astral.sh/uv/reference/settings/#exclude-newer>
 
-The `[tool.uv]` table in pyproject.toml has `exclude-newer = "7 days"` set.
-This is to help protect you from
+The `[tool.uv]` table in pyproject.toml has `exclude-newer = "7 days"` set. This
+is to help protect you from
 [supply chain attacks](https://astral.sh/blog/securing-from-supply-chain-attacks).
 If you need newer releases of your dependencies, consider exempting specific
 dependencies like so:
@@ -114,13 +114,12 @@ exclude-newer-package = {
 ### Minimum coverage
 
 The `[tool.coverage.report]` table has `fail_under = 100` set. This means
-`uv run pytest` will fail if your test suite doesn't satisfy 100% coverage.
-You can lower this to a different percentage like 90%, or omit the key to
-remove the minimum coverage requirement.
+`uv run pytest` will fail if your test suite doesn't satisfy 100% coverage. You
+can lower this to a different percentage like 90%, or omit the key to remove the
+minimum coverage requirement.
 
-If you don't want coverage measurements on every test run by default,
-you can remove the `--cov` flag from the default `addopts` arguments
-in `[tool.pytest]`.
+If you don't want coverage measurements on every test run by default, you can
+remove the `--cov` flag from the default `addopts` arguments in `[tool.pytest]`.
 
 ### Ruff lint rules
 
@@ -187,9 +186,9 @@ versions. If you want to bump all your dependencies at once, use
 Note that if you're publishing your app/library, you _should_ increase version
 specifiers when your app relies on features from a newer version than the
 minimum set in your pyproject.toml. Otherwise, consumers may use older and
-incompatible dependencies, as lockfiles don't apply to their environments.
-For example if you have `requests>=2.0.0` and want to raise the required version
-to 2.34.2, you can run `uv add "requests>=2.34.2"`.
+incompatible dependencies, as lockfiles don't apply to their environments. For
+example if you have `requests>=2.0.0` and want to raise the required version to
+2.34.2, you can run `uv add "requests>=2.34.2"`.
 
 Avoid setting upper bounds on your version specifiers like `<2.0.0` or
 `~=1.0.0`. A major release from a library doesn't mean they're guaranteed to
@@ -218,10 +217,10 @@ If you're not used to Python's
 [packaging ecosystem](https://packaging.python.org/en/latest/), (3) will feel
 most familiar as it gives you a traditional `main.py` script you can run with
 `uv run main.py`. However, it omits the `[build-system]` table from your
-pyproject.toml which means you will not be able to publish your project in
-a conventional manner for others to install. This is fine for internal apps
-where you aren't planning to publish it, but if you're comfortable working
-with Python packages, you can always choose (1) regardless of what app it is.
+pyproject.toml which means you will not be able to publish your project in a
+conventional manner for others to install. This is fine for internal apps where
+you aren't planning to publish it, but if you're comfortable working with Python
+packages, you can always choose (1) regardless of what app it is.
 
 ## License
 

@@ -107,6 +107,7 @@ respect-gitignore = true
 code-blocks = false
 tables = false
 reflow = true  # https://rumdl.dev/configuration/#wrap-long-paragraphs
+reflow-mode = "normalize"
 
 [tool.rumdl.MD044]
 # https://rumdl.dev/md044/#configuration
