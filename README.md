@@ -12,6 +12,23 @@ projects.
 - Markdown formatting with [Rumdl](https://rumdl.dev/)
 - Link checking with [Lychee](https://lychee.cli.rs/)
 
+## Table of contents
+
+<!-- BEGIN mktoc -->
+
+- [python-template](#python-template)
+- [Features](#features)
+- [Table of contents](#table-of-contents)
+- [Opinionated configuration](#opinionated-configuration)
+  - [Minimum dependency age](#minimum-dependency-age)
+  - [Minimum coverage](#minimum-coverage)
+- [Setting up pre-commit](#setting-up-pre-commit)
+- [Creating from scratch](#creating-from-scratch)
+- [How do I bump my dependencies?](#how-do-i-bump-my-dependencies)
+- [Best practices for security](#best-practices-for-security)
+
+<!-- END mktoc -->
+
 ## Opinionated configuration
 
 ### Minimum dependency age
