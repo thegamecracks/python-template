@@ -115,6 +115,8 @@ pre-commit install
 
 I also included a pre-commit.yml workflow to run pre-commit hooks in CI.
 
+To update pre-commit hooks, run `prek update` or `pre-commit autoupdate`.
+
 ## How do I bump my dependencies?
 
 Don't worry, you don't need to bump any versions in pyproject.toml yourself. uv
