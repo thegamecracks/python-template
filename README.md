@@ -12,6 +12,27 @@ projects.
 - Markdown formatting with [Rumdl](https://rumdl.dev/)
 - Link checking with [Lychee](https://lychee.cli.rs/)
 
+## Opinionated configuration
+
+### exclude-newer
+
+https://docs.astral.sh/uv/reference/settings/#exclude-newer
+
+The `[tool.uv]` table in pyproject.toml has `exclude-newer = "7 days"` set.
+This is to help protect you from
+[supply chain attacks](https://astral.sh/blog/securing-from-supply-chain-attacks).
+If you need newer releases of your dependencies, consider exempting specific
+dependencies like so:
+
+```toml
+[tool.uv]
+exclude-newer = "7 days"
+exclude-newer-package = {
+    tqdm = "1 day",     # lower cooldown to a date/duration
+    markupsafe = false, # ignore cooldown for this package
+}
+```
+
 ## Creating from scratch
 
 uv already has a [great guide](https://docs.astral.sh/uv/guides/projects/) on
@@ -34,3 +55,7 @@ pyproject.toml which means you will not be able to publish your project in
 a conventional manner for others to install. This is fine for internal apps
 where you aren't planning to publish it, but if you're comfortable working
 with Python packages, you can always choose (1) regardless of what app it is.
+
+## Best practices for security
+
+- https://astral.sh/blog/securing-from-supply-chain-attacks
