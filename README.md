@@ -7,6 +7,8 @@ My best practices for modern Python projects!
 - Project management with [uv](https://docs.astral.sh/uv/)
 - Strict linting with [Ruff](https://docs.astral.sh/ruff/)
 - Type checking with [ty](https://docs.astral.sh/ty/)
+- Test suite with [pytest](https://docs.pytest.org/en/stable/)
+- Code coverage with [Coverage.py](https://coverage.readthedocs.io/en/latest/)
 - pre-commit hooks using [Prek](https://prek.j178.dev/)
 - Markdown formatting with [rumdl](https://rumdl.dev/)
 - Table of contents with [md-toc](https://github.com/frnmst/md-toc)
@@ -19,6 +21,7 @@ My best practices for modern Python projects!
 - [python-template](#python-template)
   - [Features](#features)
   - [Table of contents](#table-of-contents)
+  - [Running tests](#running-tests)
   - [Opinionated configuration](#opinionated-configuration)
     - [Minimum dependency age](#minimum-dependency-age)
     - [Minimum coverage](#minimum-coverage)
@@ -29,6 +32,17 @@ My best practices for modern Python projects!
   - [Creating from scratch](#creating-from-scratch)
 
 <!--TOC-->
+
+## Running tests
+
+This project comes pre-configured with
+[pytest](https://docs.pytest.org/en/stable/),
+[Coverage.py](https://coverage.readthedocs.io/en/7.18.0/),
+and [pytest-cov](https://pytest-cov.readthedocs.io/en/latest/readme.html).
+
+```bash
+uv run pytest  # runs --cov by default in [tool.pytest]
+```
 
 ## Opinionated configuration
 
