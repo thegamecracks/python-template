@@ -5,9 +5,9 @@ import pytest
 from python_template import hello
 
 
-def test_hello_default(example_fixture: str) -> None:
+def test_hello_default(patched_username: str) -> None:
     """Calling hello without arguments uses "python-template" as the default."""
-    assert hello() == example_fixture
+    assert hello() == f"Hello, {patched_username}!"
 
 
 def test_hello_name() -> None:

@@ -1,14 +1,19 @@
 """A set of functions to return greetings."""
 
+import getpass
+
 __all__ = ("hello",)
 
 
-def hello(name: str = "python-template") -> str:
+def hello(name: str | None = None) -> str:
     """Create a greeting message.
 
-    :param name: The name to be greeted.
+    :param name: The name to be greeted. If none, uses the current username.
     :returns: The formatted greeting.
     """
+    if name is None:
+        name = getpass.getuser()
+
     return _create_hello_greeting(name)
 
 

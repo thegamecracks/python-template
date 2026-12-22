@@ -8,6 +8,8 @@ import pytest
 
 
 @pytest.fixture
-def example_fixture() -> str:
-    """Return the expected string for hello()."""
-    return "Hello, python-template!"
+def patched_username(monkeypatch: pytest.MonkeyPatch) -> str:
+    """Monkeypatch the username returned by `getpass.getuser()`."""
+    username = "testuser"
+    monkeypatch.setattr("getpass.getuser", lambda: username)
+    return username
