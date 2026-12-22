@@ -2,15 +2,15 @@
 
 ## Python tooling
 
-- Ruff: https://docs.astral.sh/ruff/llms.txt
-- ty: https://docs.astral.sh/ty/llms.txt
-- uv: https://docs.astral.sh/uv/llms.txt
+- Ruff: <https://docs.astral.sh/ruff/llms.txt>
+- ty: <https://docs.astral.sh/ty/llms.txt>
+- uv: <https://docs.astral.sh/uv/llms.txt>
 
 ## Code quality tooling
 
-- Rumdl: https://rumdl.dev/global-settings/
-- Lychee: https://lychee.cli.rs/guides/config/
-- Prek: https://prek.j178.dev/llms.txt
+- Rumdl: <https://rumdl.dev/global-settings/>
+- Lychee: <https://lychee.cli.rs/guides/config/>
+- Prek: <https://prek.j178.dev/llms.txt>
 
 ## Workflow
 

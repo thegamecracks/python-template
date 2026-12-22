@@ -16,7 +16,7 @@ projects.
 
 ### Minimum dependency age
 
-https://docs.astral.sh/uv/reference/settings/#exclude-newer
+<https://docs.astral.sh/uv/reference/settings/#exclude-newer>
 
 The `[tool.uv]` table in pyproject.toml has `exclude-newer = "7 days"` set.
 This is to help protect you from
@@ -61,7 +61,7 @@ don't want to blindly start a repository from this template:
 If you're not used to Python's
 [packaging ecosystem](https://packaging.python.org/en/latest/), (3) will feel
 most familiar as it gives you a traditional `main.py` script you can run with
-`uv run main.py`. However, it omits the `[build-system]` table from your 
+`uv run main.py`. However, it omits the `[build-system]` table from your
 pyproject.toml which means you will not be able to publish your project in
 a conventional manner for others to install. This is fine for internal apps
 where you aren't planning to publish it, but if you're comfortable working
@@ -89,4 +89,4 @@ to be 100% sure that you actually need an upper bound.
 
 ## Best practices for security
 
-- https://astral.sh/blog/securing-from-supply-chain-attacks
+- <https://astral.sh/blog/securing-from-supply-chain-attacks>
