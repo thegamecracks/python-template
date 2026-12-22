@@ -12,8 +12,7 @@ authors = [
     { name = "username", email = "username@example.com" }
 ]
 classifiers = [
-    # Remove this classifier to allow publishing on PyPI
-    "Private :: Do Not Upload",
+    "Private :: Do Not Upload",  # prevents accidentally publishing on PyPI
 ]
 requires-python = ">=3.14"
 dependencies = []
