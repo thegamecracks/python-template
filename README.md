@@ -60,13 +60,20 @@ If you don't want coverage measurements on every test run by default,
 you can remove the `--cov` flag from the default `addopts` arguments
 in `[tool.pytest]`.
 
+### Wrapping long paragraphs
+
+`[tool.rumdl]` has `line-length = 80` to enforce line length in Markdown files,
+and `[tool.rumdl.MD013]` has `reflow = true` set to auto-wrap paragraphs. If you
+want rumdl to be less opinionated, increase the line length and disable reflow.
+
 ## Setting up pre-commit
 
 [pre-commit](https://pre-commit.com/) and [Prek](https://prek.j178.dev/) allows
 you to run checks before every commit to ensure code quality. In this template,
-I have rumdl, ruff, and ty configured to run on every commit alongside pre-commit's
-first-party hooks. Prek is a drop-in replacement for pre-commit and I'd recommend
-using that, but both will work with the same .pre-commit-config.yaml file.
+I have rumdl, ruff, and ty configured to run on every commit alongside
+pre-commit's first-party hooks. Prek is a drop-in replacement for pre-commit and
+I'd recommend using that, but both will work with the same
+.pre-commit-config.yaml file.
 
 Using Prek:
 
@@ -84,33 +91,36 @@ pre-commit run --all-files
 pre-commit install
 ```
 
-We also include a pre-commit.yml workflow to run the same pre-commit hooks in CI.
+We also include a pre-commit.yml workflow to run the same pre-commit hooks in
+CI.
 
 ## How do I bump my dependencies?
 
-Don't worry, you don't need to bump any versions in pyproject.toml yourself.
-uv uses [uv.lock](https://docs.astral.sh/uv/concepts/projects/layout/#the-lockfile)
-to pin your dependencies so everyone working on the repository gets the same versions.
-If you want to bump all your dependencies at once, use `uv lock --upgrade` or
-`uv sync --upgrade`.
+Don't worry, you don't need to bump any versions in pyproject.toml yourself. uv
+uses [uv.lock](https://docs.astral.sh/uv/concepts/projects/layout/#the-lockfile)
+to pin your dependencies so everyone working on the repository gets the same
+versions. If you want to bump all your dependencies at once, use
+`uv lock --upgrade` or `uv sync --upgrade`.
 
 Note that if you're publishing your app/library, you _should_ bump dependencies
-if your app starts relying on features from a newer version than the minimum version
-specified in your pyproject.toml, as end users installing from PyPI or similar
-won't have their dependencies pinned by uv.lock. Do this with `uv add "pytest>=9.2.0"`.
+if your app starts relying on features from a newer version than the minimum
+version specified in your pyproject.toml, as end users installing from PyPI or
+similar won't have their dependencies pinned by uv.lock. Do this with
+`uv add "pytest>=9.2.0"`.
 
-Avoid setting upper bounds on your version specifiers like `<2.0.0` or `~=1.0.0`.
-A major release from a library doesn't mean they're guaranteed to break your code,
-you'll often gatekeep yourself from bug fixes and security patches, and version solvers
-tend to backsolve dependencies to bypass the requirement anyway. See Henry Schreiner's
+Avoid setting upper bounds on your version specifiers like `<2.0.0` or
+`~=1.0.0`. A major release from a library doesn't mean they're guaranteed to
+break your code, you'll often gatekeep yourself from bug fixes and security
+patches, and version solvers tend to backsolve dependencies to bypass the
+requirement anyway. See Henry Schreiner's
 [very thorough article](https://iscinumpy.dev/post/bound-version-constraints/)
 to be 100% sure that you actually need an upper bound.
 
 ## Creating from scratch
 
-If you don't want to blindly start a repository from this template, you can follow
-uv's [guide](https://docs.astral.sh/uv/guides/projects/) on bootstrapping new projects.
-Here's some hints on the project base to choose:
+If you don't want to blindly start a repository from this template, you can
+follow uv's [guide](https://docs.astral.sh/uv/guides/projects/) on bootstrapping
+new projects. Here's some hints on the project base to choose:
 
 1. Is it a tool you want to publish so others can install with
    [pipx](https://pipx.pypa.io/stable/tutorial/getting-started.html) or
