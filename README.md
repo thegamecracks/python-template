@@ -33,6 +33,7 @@ My best practices for modern Python projects!
   - [Setting up pre-commit](#setting-up-pre-commit)
   - [How do I bump my dependencies?](#how-do-i-bump-my-dependencies)
   - [Creating from scratch](#creating-from-scratch)
+  - [License](#license)
 
 <!--TOC-->
 
@@ -220,3 +221,7 @@ pyproject.toml which means you will not be able to publish your project in
 a conventional manner for others to install. This is fine for internal apps
 where you aren't planning to publish it, but if you're comfortable working
 with Python packages, you can always choose (1) regardless of what app it is.
+
+## License
+
+This template is written under the [MIT](LICENSE) license.
