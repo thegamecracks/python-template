@@ -113,8 +113,7 @@ pre-commit run --all-files
 pre-commit install
 ```
 
-We also include a pre-commit.yml workflow to run the same pre-commit hooks in
-CI.
+I also included a pre-commit.yml workflow to run pre-commit hooks in CI.
 
 ## How do I bump my dependencies?
 
