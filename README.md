@@ -182,11 +182,12 @@ to pin your dependencies so everyone working on the repository gets the same
 versions. If you want to bump all your dependencies at once, use
 `uv lock --upgrade` or `uv sync --upgrade`.
 
-Note that if you're publishing your app/library, you _should_ bump dependencies
-if your app starts relying on features from a newer version than the minimum
-version specified in your pyproject.toml, as end users installing from PyPI or
-similar won't have their dependencies pinned by uv.lock. Do this with
-`uv add "pytest>=9.2.0"`.
+Note that if you're publishing your app/library, you _should_ increase version
+specifiers when your app relies on features from a newer version than the
+minimum set in your pyproject.toml. Otherwise, consumers may use older and
+incompatible dependencies, as lockfiles don't apply to their environments.
+For example if you have `requests>=2.0.0` and want to raise the required version
+to 2.34.2, you can run `uv add "requests>=2.34.2"`.
 
 Avoid setting upper bounds on your version specifiers like `<2.0.0` or
 `~=1.0.0`. A major release from a library doesn't mean they're guaranteed to
