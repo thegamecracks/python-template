@@ -44,6 +44,32 @@ If you don't want coverage measurements on every test run by default,
 you can remove the `--cov` flag from the default `addopts` arguments
 in `[tool.pytest]`.
 
+## Setting up pre-commit
+
+[pre-commit](https://pre-commit.com/) and [Prek](https://prek.j178.dev/) allows
+you to run checks before every commit to ensure code quality. In this template,
+I have rumdl, ruff, and ty configured to run on every commit alongside pre-commit's
+first-party hooks. Prek is a drop-in replacement for pre-commit and I'd recommend
+using that, but both will work with the same .pre-commit-config.yaml file.
+
+Using Prek:
+
+```bash
+uv tool install prek
+prek install          # download and run hooks on all files
+prek run --all-files  # install hooks to run before every commit
+```
+
+Using pre-commit:
+
+```bash
+uv tool install pre-commit
+pre-commit run --all-files
+pre-commit install
+```
+
+We also include a pre-commit.yml workflow to run the same pre-commit hooks in CI.
+
 ## Creating from scratch
 
 uv already has a [great guide](https://docs.astral.sh/uv/guides/projects/) on
