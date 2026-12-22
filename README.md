@@ -22,6 +22,7 @@ My best practices for modern Python projects!
 - [python-template](#python-template)
   - [Features](#features)
   - [Table of contents](#table-of-contents)
+  - [Getting started](#getting-started)
   - [Running tests](#running-tests)
   - [Publishing](#publishing)
   - [Opinionated configuration](#opinionated-configuration)
@@ -34,6 +35,28 @@ My best practices for modern Python projects!
   - [Creating from scratch](#creating-from-scratch)
 
 <!--TOC-->
+
+## Getting started
+
+[Use this template](https://github.com/thegamecracks/python-template/generate)
+when creating a new repository. Once you have your repo, all you need is
+[uv](https://docs.astral.sh/uv/getting-started/installation/) (and preferably
+[Prek](https://prek.j178.dev/installation/#package-managers)) to get started:
+
+```bash
+git clone https://github.com/username/my-repo
+cd my-repo
+uv run python -c "import python_template; print(python_template.hello())"
+# Hello, thegamecracks!
+```
+
+uv will automatically set up a virtual environment and install the project's
+dependencies for you.
+
+Use `uv add [--dev] <package>` to add dependencies
+(see [docs](https://docs.astral.sh/uv/guides/projects/#managing-dependencies)),
+and run `prek install` to install pre-commit hooks (see
+[Setting up pre-commit](#setting-up-pre-commit)).
 
 ## Running tests
 
