@@ -6,6 +6,10 @@ readme = "README.md"
 authors = [
     { name = "username", email = "username@example.com" }
 ]
+classifiers = [
+    # If you want to allow publishing on PyPI, remove this classifier.
+    "Private :: Do Not Upload",
+]
 requires-python = ">=3.14"
 dependencies = []
 
