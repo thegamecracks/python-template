@@ -1,15 +1,14 @@
 # python-template
 
-This template encompasses my recommended tooling for building modern Python
-projects.
+My best practices for modern Python projects!
 
 ## Features
 
 - Project management with [uv](https://docs.astral.sh/uv/)
 - Strict linting with [Ruff](https://docs.astral.sh/ruff/)
-- Typechecking with [ty](https://docs.astral.sh/ty/)
+- Type checking with [ty](https://docs.astral.sh/ty/)
 - pre-commit hooks using [Prek](https://prek.j178.dev/)
-- Markdown formatting with [Rumdl](https://rumdl.dev/)
+- Markdown formatting with [rumdl](https://rumdl.dev/)
 - Table of contents with [md-toc](https://github.com/frnmst/md-toc)
 - Link checking with [Lychee](https://lychee.cli.rs/)
 
