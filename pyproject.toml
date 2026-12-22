@@ -108,6 +108,23 @@ code-blocks = false
 tables = false
 reflow = true  # https://rumdl.dev/configuration/#wrap-long-paragraphs
 
+[tool.rumdl.MD044]
+# https://rumdl.dev/md044/#configuration
+names = [
+    "Dependabot",
+    "GitHub",
+    "lychee",
+    "prek",
+    "pytest",
+    "Python",
+    "Ruff",
+    "rumdl",
+    "uv",
+    "ty",
+    "zizmor",
+]
+whole-words = true
+
 # https://docs.astral.sh/uv/reference/settings/
 [tool.uv]
 exclude-newer = "7 days"

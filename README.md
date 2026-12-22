@@ -9,12 +9,12 @@ My best practices for modern Python projects!
 - Type checking with [ty](https://docs.astral.sh/ty/)
 - Test suite with [pytest](https://docs.pytest.org/en/stable/)
 - Code coverage with [Coverage.py](https://coverage.readthedocs.io/en/latest/)
-- pre-commit hooks using [Prek](https://prek.j178.dev/)
+- pre-commit hooks using [prek](https://prek.j178.dev/)
 - Dependency updates with [Dependabot](.github/dependabot.yml)
 - CI/CD security scanning with [zizmor](https://docs.zizmor.sh/)
 - Markdown formatting with [rumdl](https://rumdl.dev/)
 - Table of contents with [md-toc](https://github.com/frnmst/md-toc)
-- Link checking with [Lychee](https://lychee.cli.rs/)
+- Link checking with [lychee](https://lychee.cli.rs/)
 
 ## Table of contents
 
@@ -43,7 +43,7 @@ My best practices for modern Python projects!
 [Use this template](https://github.com/thegamecracks/python-template/generate)
 when creating a new repository. Once you have your repo, all you need is
 [uv](https://docs.astral.sh/uv/getting-started/installation/) (and preferably
-[Prek](https://prek.j178.dev/installation/#package-managers)) to get started:
+[prek](https://prek.j178.dev/installation/#package-managers)) to get started:
 
 ```bash
 git clone https://github.com/username/my-repo
@@ -149,14 +149,14 @@ want rumdl to be less opinionated, increase the line length and disable reflow.
 
 ## Setting up pre-commit
 
-[pre-commit](https://pre-commit.com/) and [Prek](https://prek.j178.dev/) allows
+[pre-commit](https://pre-commit.com/) and [prek](https://prek.j178.dev/) allows
 you to run checks before every commit to ensure code quality. In this template,
-I have md-toc, rumdl, lychee, ruff, and ty configured to run on every commit
-alongside pre-commit's first-party hooks. Prek is a drop-in replacement for
+I have md-toc, rumdl, lychee, Ruff, and ty configured to run on every commit
+alongside pre-commit's first-party hooks. prek is a drop-in replacement for
 pre-commit and I'd recommend using that, but both will work with the same
 .pre-commit-config.yaml file.
 
-Using Prek:
+Using prek:
 
 ```bash
 uv tool install prek

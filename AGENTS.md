@@ -8,9 +8,9 @@
 
 ## Code quality tooling
 
-- Rumdl: <https://rumdl.dev/global-settings/>
-- Lychee: <https://lychee.cli.rs/guides/config/>
-- Prek: <https://prek.j178.dev/llms.txt>
+- rumdl: <https://rumdl.dev/global-settings/>
+- lychee: <https://lychee.cli.rs/guides/config/>
+- prek: <https://prek.j178.dev/llms.txt>
 
 ## Workflow
 
