@@ -22,6 +22,7 @@ My best practices for modern Python projects!
   - [Features](#features)
   - [Table of contents](#table-of-contents)
   - [Running tests](#running-tests)
+  - [Publishing](#publishing)
   - [Opinionated configuration](#opinionated-configuration)
     - [Minimum dependency age](#minimum-dependency-age)
     - [Minimum coverage](#minimum-coverage)
@@ -43,6 +44,25 @@ and [pytest-cov](https://pytest-cov.readthedocs.io/en/latest/readme.html).
 ```bash
 uv run pytest  # runs --cov by default in [tool.pytest]
 ```
+
+## Publishing
+
+If you plan on publishing your app or library on PyPI, I suggest bumping and
+tagging the version locally:
+
+```bash
+uv version --bump major  # or minor/patch
+git add pyproject.toml uv.lock
+git commit -m "build: bump version to 1.0.0"
+git tag v1.0.0
+git push
+git push --tags  # triggers release.yml workflow
+```
+
+See
+[Publishing to PyPI](https://docs.astral.sh/uv/guides/integration/github/#publishing-to-pypi)
+for configuring Trusted Publishing with GitHub.
+[release.yml](.github/workflows/release.yml) requires a `pypi` environment.
 
 ## Opinionated configuration
 
