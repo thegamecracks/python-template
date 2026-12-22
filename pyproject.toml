@@ -1,3 +1,7 @@
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
 [project]
 name = "python-template"
 version = "0.1.0"
@@ -19,10 +23,6 @@ dev = [
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
 ]
-
-[build-system]
-requires = ["uv_build>=0.14.0,<0.15.0"]
-build-backend = "uv_build"
 
 [tool.coverage.report]
 show_missing = true
