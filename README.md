@@ -10,23 +10,26 @@ projects.
 - Typechecking with [ty](https://docs.astral.sh/ty/)
 - pre-commit hooks using [Prek](https://prek.j178.dev/)
 - Markdown formatting with [Rumdl](https://rumdl.dev/)
+- Table of contents with [md-toc](https://github.com/frnmst/md-toc)
 - Link checking with [Lychee](https://lychee.cli.rs/)
 
 ## Table of contents
 
-<!-- BEGIN mktoc -->
+<!--TOC-->
 
 - [python-template](#python-template)
-- [Features](#features)
-- [Table of contents](#table-of-contents)
-- [Opinionated configuration](#opinionated-configuration)
-  - [Minimum dependency age](#minimum-dependency-age)
-  - [Minimum coverage](#minimum-coverage)
-- [Setting up pre-commit](#setting-up-pre-commit)
-- [Creating from scratch](#creating-from-scratch)
-- [How do I bump my dependencies?](#how-do-i-bump-my-dependencies)
+  - [Features](#features)
+  - [Table of contents](#table-of-contents)
+  - [Opinionated configuration](#opinionated-configuration)
+    - [Minimum dependency age](#minimum-dependency-age)
+    - [Minimum coverage](#minimum-coverage)
+    - [Ruff lint rules](#ruff-lint-rules)
+    - [Wrapping long paragraphs](#wrapping-long-paragraphs)
+  - [Setting up pre-commit](#setting-up-pre-commit)
+  - [How do I bump my dependencies?](#how-do-i-bump-my-dependencies)
+  - [Creating from scratch](#creating-from-scratch)
 
-<!-- END mktoc -->
+<!--TOC-->
 
 ## Opinionated configuration
 
