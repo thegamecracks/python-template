@@ -62,4 +62,5 @@ exclude-newer = "7 days"
 dev = [
     "coverage>=7.18.0",
     "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
 ]
