@@ -195,7 +195,9 @@ break your code, you'll often gatekeep yourself from bug fixes and security
 patches, and version solvers tend to backsolve dependencies to bypass the
 requirement anyway. See Henry Schreiner's
 [very thorough article](https://iscinumpy.dev/post/bound-version-constraints/)
-to be 100% sure that you actually need an upper bound.
+on its problems in the Python ecosystem, and
+[examples](https://iscinumpy.dev/post/bound-version-constraints/#upper-limits-are-valid-sometimes)
+where upper bounds are necessary.
 
 ## Creating from scratch
 
