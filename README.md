@@ -14,7 +14,7 @@ projects.
 
 ## Opinionated configuration
 
-### exclude-newer
+### Minimum dependency age
 
 https://docs.astral.sh/uv/reference/settings/#exclude-newer
 
@@ -32,6 +32,17 @@ exclude-newer-package = {
     markupsafe = false, # ignore cooldown for this package
 }
 ```
+
+### Minimum coverage
+
+The `[tool.coverage.report]` table has `fail_under = 100` set. This means
+`uv run pytest` will fail if your test suite doesn't satisfy 100% coverage.
+You can lower this to a different percentage like 90%, or omit the key to
+remove the minimum coverage requirement.
+
+If you don't want coverage measurements on every test run by default,
+you can remove the `--cov` flag from the default `addopts` arguments
+in `[tool.pytest]`.
 
 ## Creating from scratch
 
