@@ -9,8 +9,7 @@ projects.
 - Strict linting with [Ruff](https://docs.astral.sh/ruff/)
 - Typechecking with [ty](https://docs.astral.sh/ty/)
 - pre-commit hooks using [Prek](https://prek.j178.dev/)
-- Formatting with [Biome.js](https://biomejs.dev/installation/quick-start/)
-  (in a Python project? never!!!)
+- Markdown formatting with [Rumdl](https://rumdl.dev/)
 - Link checking with [Lychee](https://lychee.cli.rs/)
 
 ## Creating from scratch

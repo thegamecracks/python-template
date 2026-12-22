@@ -8,7 +8,7 @@
 
 ## Code quality tooling
 
-- Biome: https://biomejs.dev/reference/configuration/
+- Rumdl: https://rumdl.dev/global-settings/
 - Lychee: https://lychee.cli.rs/guides/config/
 - Prek: https://prek.j178.dev/llms.txt
 

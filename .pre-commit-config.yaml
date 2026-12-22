@@ -15,10 +15,12 @@ repos:
       - id: fix-byte-order-marker
       - id: trailing-whitespace
 
-  - repo: https://github.com/biomejs/pre-commit
-    rev: v2.6.11
+  - repo: https://github.com/rvben/rumdl-pre-commit
+    rev: v0.4.3
     hooks:
-      - id: biome-check
+      - id: rumdl-check
+        args: [--fix]
+      - id: rumdl-fmt
 
   - repo: https://github.com/lycheeverse/lychee
     rev: lychee-v0.24.2
