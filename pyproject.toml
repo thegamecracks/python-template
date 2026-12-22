@@ -2,6 +2,7 @@
 requires = ["uv_build>=0.14.0,<0.15.0"]
 build-backend = "uv_build"
 
+# https://packaging.python.org/en/latest/guides/writing-pyproject-toml/
 [project]
 name = "python-template"
 version = "0.1.0"
@@ -17,6 +18,7 @@ classifiers = [
 requires-python = ">=3.14"
 dependencies = []
 
+# https://packaging.python.org/en/latest/specifications/dependency-groups/
 [dependency-groups]
 dev = [
     "coverage>=7.18.0",
@@ -24,6 +26,7 @@ dev = [
     "pytest-cov>=7.1.0",
 ]
 
+# https://coverage.readthedocs.io/en/latest/config.html
 [tool.coverage.report]
 show_missing = true
 skip_covered = true
@@ -33,9 +36,11 @@ fail_under = 100
 branch = true
 source = ["src/"]
 
+# https://docs.pytest.org/en/stable/reference/reference.html#ini-options-ref
 [tool.pytest]
 addopts = ["--cov"]
 
+# https://docs.astral.sh/ruff/configuration/
 [tool.ruff]
 line-length = 100
 
@@ -87,6 +92,7 @@ ignore = [
 [tool.ruff.lint.isort]
 combine-as-imports = true
 
+# https://rumdl.dev/global-settings/
 [tool.rumdl]
 # Global configuration options
 line-length = 80
@@ -126,6 +132,7 @@ reflow = true  # https://rumdl.dev/configuration/#wrap-long-paragraphs
 # names = ["rumdl", "Markdown", "GitHub"]  # Proper names that should be capitalized correctly
 # code-blocks = false  # Check code blocks for proper names (default: false, skips code blocks)
 
+# https://docs.astral.sh/uv/reference/settings/
 [tool.uv]
 exclude-newer = "7 days"
 exclude-newer-package = { uv-build = "3 days" }
