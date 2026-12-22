@@ -25,7 +25,6 @@ projects.
 - [Setting up pre-commit](#setting-up-pre-commit)
 - [Creating from scratch](#creating-from-scratch)
 - [How do I bump my dependencies?](#how-do-i-bump-my-dependencies)
-- [Best practices for security](#best-practices-for-security)
 
 <!-- END mktoc -->
 
@@ -129,7 +128,3 @@ you'll often gatekeep yourself from bug fixes and security patches, and version 
 tend to backsolve dependencies to bypass the requirement anyway. See Henry Schreiner's
 [very thorough article](https://iscinumpy.dev/post/bound-version-constraints/)
 to be 100% sure that you actually need an upper bound.
-
-## Best practices for security
-
-- <https://astral.sh/blog/securing-from-supply-chain-attacks>
