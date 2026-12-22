@@ -126,9 +126,9 @@ want rumdl to be less opinionated, increase the line length and disable reflow.
 
 [pre-commit](https://pre-commit.com/) and [Prek](https://prek.j178.dev/) allows
 you to run checks before every commit to ensure code quality. In this template,
-I have rumdl, ruff, and ty configured to run on every commit alongside
-pre-commit's first-party hooks. Prek is a drop-in replacement for pre-commit and
-I'd recommend using that, but both will work with the same
+I have md-toc, rumdl, lychee, ruff, and ty configured to run on every commit
+alongside pre-commit's first-party hooks. Prek is a drop-in replacement for
+pre-commit and I'd recommend using that, but both will work with the same
 .pre-commit-config.yaml file.
 
 Using Prek:
