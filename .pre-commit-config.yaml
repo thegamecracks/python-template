@@ -20,7 +20,6 @@ repos:
     hooks:
       - id: rumdl-check
         args: [--fix]
-      - id: rumdl-fmt
 
   - repo: https://github.com/lycheeverse/lychee
     rev: lychee-v0.24.2
