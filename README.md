@@ -60,6 +60,25 @@ If you don't want coverage measurements on every test run by default,
 you can remove the `--cov` flag from the default `addopts` arguments
 in `[tool.pytest]`.
 
+### Ruff lint rules
+
+In `[tool.ruff.lint]`, I have a bunch of lint rules enabled and disabled, and I
+explicitly opted in to `ALL` future lint rules. If you want more stability,
+remove `ALL` and tweak the lints to your liking. For example:
+
+```toml
+[tool.ruff.lint]
+ignore = [
+    # https://docs.astral.sh/ruff/rules/?linter=pydocstyle-d
+    "D100",  # ignore undocumented public modules
+    "D101",  # ignore undocumented public classes
+    "D102",  # ignore undocumented public methods
+    "D103",  # ignore undocumented public functions
+]
+```
+
+See all Ruff rules at <https://docs.astral.sh/ruff/rules/>.
+
 ### Wrapping long paragraphs
 
 `[tool.rumdl]` has `line-length = 80` to enforce line length in Markdown files,
