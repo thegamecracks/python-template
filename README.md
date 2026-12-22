@@ -11,6 +11,7 @@ My best practices for modern Python projects!
 - Code coverage with [Coverage.py](https://coverage.readthedocs.io/en/latest/)
 - pre-commit hooks using [Prek](https://prek.j178.dev/)
 - Dependency updates with [Dependabot](.github/dependabot.yml)
+- CI/CD security scanning with [zizmor](https://docs.zizmor.sh/)
 - Markdown formatting with [rumdl](https://rumdl.dev/)
 - Table of contents with [md-toc](https://github.com/frnmst/md-toc)
 - Link checking with [Lychee](https://lychee.cli.rs/)
