@@ -22,7 +22,7 @@ don't want to blindly start a repository from this template:
 1. Is it a tool you want to publish so others can install with
    [pipx](https://pipx.pypa.io/stable/tutorial/getting-started.html) or
    [uv tool](https://docs.astral.sh/uv/guides/tools/)? `uv init --app`
-2. Is it a library you want to publish so others can import it? `uv init`
+2. Is it a library you want to publish so others can import it? `uv init --lib`
 3. Is it an application where you only care about running inside the repository?
    `uv init --no-package`
 
