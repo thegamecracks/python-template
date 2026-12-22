@@ -113,6 +113,8 @@ exclude-newer-package = {
 
 ### Minimum coverage
 
+<https://coverage.readthedocs.io/en/latest/config.html#report-fail-under>
+
 The `[tool.coverage.report]` table has `fail_under = 100` set. This means
 `uv run pytest` will fail if your test suite doesn't satisfy 100% coverage. You
 can lower this to a different percentage like 90%, or omit the key to remove the
@@ -122,6 +124,8 @@ If you don't want coverage measurements on every test run by default, you can
 remove the `--cov` flag from the default `addopts` arguments in `[tool.pytest]`.
 
 ### Ruff lint rules
+
+<https://docs.astral.sh/ruff/linter/#rule-selection>
 
 In `[tool.ruff.lint]`, I have a bunch of lint rules enabled and disabled, and I
 explicitly opted in to `ALL` future lint rules. If you want more stability,
@@ -141,6 +145,8 @@ ignore = [
 See all Ruff rules at <https://docs.astral.sh/ruff/rules/>.
 
 ### Wrapping long paragraphs
+
+<https://rumdl.dev/md013/#configuration>
 
 `[tool.rumdl]` has `line-length = 80` to enforce line length in Markdown files,
 and `[tool.rumdl.MD013]` has `reflow = true` set to auto-wrap paragraphs. If you
