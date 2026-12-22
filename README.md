@@ -11,6 +11,7 @@ projects.
 - pre-commit hooks using [Prek](https://prek.j178.dev/)
 - Formatting with [Biome.js](https://biomejs.dev/installation/quick-start/)
   (in a Python project? never!!!)
+- Link checking with [Lychee](https://lychee.cli.rs/)
 
 ## Creating from scratch
 
