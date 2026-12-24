@@ -15,6 +15,8 @@
 
 My best practices for modern Python projects!
 
+![Terminal recording of setting up python-template](docs/setup.gif)
+
 ## Features
 
 - Project management with [uv](https://docs.astral.sh/uv/)
