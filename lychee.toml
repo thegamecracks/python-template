@@ -10,5 +10,15 @@ root_dir = "."
 # Do not skip hidden directories and files
 hidden = true
 
+# Pre-commit passes every text file to lychee, not just documentation. Skip
+# dependency locks and source/test files whose URL-shaped text is a template,
+# escaped regex, or fixture rather than a link to check.
+exclude_path = [
+    '^uv\.lock$',
+    '^src/',
+    '^tests/',
+    '^scripts/',
+]
+
 # Only check local files
 offline = true
