@@ -15,6 +15,8 @@ My best practices for modern Python projects!
 - Markdown formatting with [rumdl](https://rumdl.dev/)
 - Table of contents with [md-toc](https://github.com/frnmst/md-toc)
 - Link checking with [lychee](https://lychee.cli.rs/)
+- Conventional commits with
+  [conventional-pre-commit](https://github.com/compilerla/conventional-pre-commit)
 
 ## Table of contents
 
@@ -30,6 +32,7 @@ My best practices for modern Python projects!
     - [Minimum dependency age](#minimum-dependency-age)
     - [Minimum coverage](#minimum-coverage)
     - [Ruff lint rules](#ruff-lint-rules)
+    - [Conventional commits](#conventional-commits)
     - [Wrapping long paragraphs](#wrapping-long-paragraphs)
   - [Setting up pre-commit](#setting-up-pre-commit)
   - [How do I bump my dependencies?](#how-do-i-bump-my-dependencies)
@@ -143,6 +146,17 @@ ignore = [
 ```
 
 See all Ruff rules at <https://docs.astral.sh/ruff/rules/>.
+
+### Conventional commits
+
+The
+[conventional-pre-commit](https://github.com/compilerla/conventional-pre-commit)
+hook is used for enforcing
+[Conventional Commits](https://www.conventionalcommits.org/) messages like
+`feat: add echo command`, `fix(api): require starts_at before ends_at`, and
+`docs: add conventional commits section`. If you don't want conventional
+commits, remove this hook from
+[.pre-commit-config.yaml](.pre-commit-config.yaml).
 
 ### Wrapping long paragraphs
 
