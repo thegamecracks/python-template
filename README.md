@@ -192,8 +192,8 @@ Using prek:
 
 ```bash
 uv tool install prek
-prek install          # download and run hooks on all files
-prek run --all-files  # install hooks to run before every commit
+prek install          # install hooks to run before every commit
+prek run --all-files  # download and run hooks on all files
 ```
 
 Using pre-commit:
