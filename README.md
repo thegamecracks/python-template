@@ -32,6 +32,8 @@ My best practices for modern Python projects!
 - Link checking with [lychee](https://lychee.cli.rs/)
 - Conventional commits with
   [conventional-pre-commit](https://github.com/compilerla/conventional-pre-commit)
+- Tagged publishing and releases with
+  [Keep a Changelog](#changelog-based-releases)
 
 ## Table of contents
 
@@ -48,6 +50,7 @@ My best practices for modern Python projects!
     - [Minimum coverage](#minimum-coverage)
     - [Ruff lint rules](#ruff-lint-rules)
     - [Conventional commits](#conventional-commits)
+    - [Changelog-based releases](#changelog-based-releases)
     - [Wrapping long paragraphs](#wrapping-long-paragraphs)
   - [Setting up pre-commit](#setting-up-pre-commit)
   - [How do I bump my dependencies?](#how-do-i-bump-my-dependencies)
@@ -95,8 +98,17 @@ If you plan on publishing your app or library on PyPI, I suggest bumping and
 tagging the version locally:
 
 ```bash
-uv version --bump major  # or minor/patch
-git add pyproject.toml uv.lock
+# optional: see Changelog-based releases
+npm install -g keep-a-changelog
+
+# Let's bump the version and write stuff in our changelog
+uv version 1.0.0  # or --bump <major|minor|patch>
+changelog --format markdownlint --added "Christmas-special greetings" --fixed "Don't greet the grinch"
+changelog --format markdownlint --release --version 1.0.0
+changelog --format markdownlint --create none
+
+# Now commit, tag, and push
+git add pyproject.toml uv.lock CHANGELOG.md
 git commit -m "build: bump version to 1.0.0"
 git tag v1.0.0
 git push
@@ -106,7 +118,8 @@ git push --tags  # triggers release.yml workflow
 See
 [Publishing to PyPI](https://docs.astral.sh/uv/guides/integration/github/#publishing-to-pypi)
 for configuring Trusted Publishing with GitHub.
-[release.yml](.github/workflows/release.yml) requires a `pypi` environment.
+[release.yml](.github/workflows/release.yml) requires a `pypi` environment. Also
+see [Changelog-based releases](#changelog-based-releases).
 
 ## Opinionated configuration
 
@@ -172,6 +185,29 @@ hook is used for enforcing
 `docs: add conventional commits section`. If you don't want conventional
 commits, remove this hook from
 [.pre-commit-config.yaml](.pre-commit-config.yaml).
+
+### Changelog-based releases
+
+Version tags and CHANGELOG.md are used for automatic GitHub releases. When you
+push a `v*` tag, it triggers the [release.yml](.github/workflows/release.yml)
+workflow which builds and tests the package, publishes to PyPI, and creates a
+GitHub release using CHANGELOG.md.
+
+You can maintain `CHANGELOG.md` with the
+[keep-a-changelog](https://github.com/oscarotero/keep-a-changelog#cli) CLI:
+
+```bash
+npm install -g keep-a-changelog
+changelog --format markdownlint --added "New feature"
+changelog --format markdownlint -i  # interactive mode
+changelog --format markdownlint --release --version 1.0.0
+changelog --format markdownlint --create none  # restore [Unreleased] section
+```
+
+If you don't want the npm CLI, you can handwrite the
+[CHANGELOG.md](CHANGELOG.md) file yourself, or get rid of it entirely alongside
+the `validate-changelog` and `create-release` jobs in
+[release.yml](.github/workflows/release.yml).
 
 ### Wrapping long paragraphs
 
