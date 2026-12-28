@@ -17,6 +17,14 @@ classifiers = [
 requires-python = ">=3.14"
 dependencies = []
 
+[project.urls]
+# https://packaging.python.org/en/latest/specifications/well-known-project-urls/#well-known-labels
+Homepage = "https://github.com/thegamecracks/python-template"
+GitHub = "https://github.com/thegamecracks/python-template"
+Changelog = "https://github.com/thegamecracks/python-template/blob/main/CHANGELOG.md"
+Documentation = "https://github.com/thegamecracks/python-template#python-template"
+Issues = "https://github.com/thegamecracks/python-template/issues"
+
 # https://packaging.python.org/en/latest/specifications/dependency-groups/
 [dependency-groups]
 dev = [
