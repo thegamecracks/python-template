@@ -115,6 +115,19 @@ git push
 git push --tags  # triggers release.yml workflow
 ```
 
+Alternatively, use [just](https://just.systems/man/en/) to prepare the release:
+
+```bash
+just release 1.0.0  # or --bump <major|minor|patch>
+# [main 8c8ddf2] build: bump version to 1.0.0
+#  3 files changed, 6 insertions(+), 3 deletions(-)
+#
+# Release v1.0.0 is committed and tagged. Push it with:
+#
+#   git push
+#   git push --tags
+```
+
 See
 [Publishing to PyPI](https://docs.astral.sh/uv/guides/integration/github/#publishing-to-pypi)
 for configuring Trusted Publishing with GitHub.
@@ -204,9 +217,11 @@ changelog --format markdownlint --release --version 1.0.0
 changelog --format markdownlint --create none  # restore [Unreleased] section
 ```
 
-If you don't want the npm CLI, you can handwrite the
-[CHANGELOG.md](CHANGELOG.md) file yourself, or get rid of it entirely alongside
-the `validate-changelog` and `create-release` jobs in
+The changelog CLI is also automated by the `just release` recipe.
+
+If you don't want to use it, you can handwrite the [CHANGELOG.md](CHANGELOG.md)
+file yourself, or remove changelog-based releases entirely alongside the
+`validate-changelog` and `create-release` jobs in
 [release.yml](.github/workflows/release.yml).
 
 ### Wrapping long paragraphs
