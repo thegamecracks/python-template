@@ -98,16 +98,7 @@ If you plan on publishing your app or library on PyPI, I suggest bumping and
 tagging the version locally:
 
 ```bash
-# optional: see Changelog-based releases
-npm install -g keep-a-changelog
-
-# Let's bump the version and write stuff in our changelog
 uv version 1.0.0  # or --bump <major|minor|patch>
-changelog --format markdownlint --added "Christmas-special greetings" --fixed "Don't greet the grinch"
-changelog --format markdownlint --release --version 1.0.0
-changelog --format markdownlint --create none
-
-# Now commit, tag, and push
 git add pyproject.toml uv.lock CHANGELOG.md
 git commit -m "build: bump version to 1.0.0"
 git tag v1.0.0
@@ -201,28 +192,13 @@ commits, remove this hook from
 
 ### Changelog-based releases
 
-Version tags and CHANGELOG.md are used for automatic GitHub releases. When you
-push a `v*` tag, it triggers the [release.yml](.github/workflows/release.yml)
-workflow which builds and tests the package, publishes to PyPI, and creates a
-GitHub release using CHANGELOG.md.
+CHANGELOG.md is used for automatic GitHub releases. When you push a `v*` tag, it
+triggers the [release.yml](.github/workflows/release.yml) workflow which builds
+and tests the package, publishes to PyPI, and extracts content from the
+corresponding CHANGELOG.md entry to create a GitHub release.
 
-You can maintain `CHANGELOG.md` with the
-[keep-a-changelog](https://github.com/oscarotero/keep-a-changelog#cli) CLI:
-
-```bash
-npm install -g keep-a-changelog
-changelog --format markdownlint --added "New feature"
-changelog --format markdownlint -i  # interactive mode
-changelog --format markdownlint --release --version 1.0.0
-changelog --format markdownlint --create none  # restore [Unreleased] section
-```
-
-The changelog CLI is also automated by the `just release` recipe.
-
-If you don't want to use it, you can handwrite the [CHANGELOG.md](CHANGELOG.md)
-file yourself, or remove changelog-based releases entirely alongside the
-`validate-changelog` and `create-release` jobs in
-[release.yml](.github/workflows/release.yml).
+If you don't want this, you can remove the `validate-changelog` and
+`create-release` jobs in [release.yml](.github/workflows/release.yml).
 
 ### Wrapping long paragraphs
 
