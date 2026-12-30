@@ -1,12 +1,12 @@
 # python-template
 
 <!--
-[![PyPI][pypi-badge]](https://pypi.org/project/python-template/)
-[![release][release-badge]](https://docs.astral.sh/uv/)
+[![PyPI version][pypi-badge]](https://pypi.org/project/python-template/)
+[![Release workflow status][release-badge]](https://docs.astral.sh/uv/)
 -->
-[![tests](https://img.shields.io/github/actions/workflow/status/thegamecracks/python-template/pytest.yml?style=flat-square&logo=pytest&label=tests)](https://docs.pytest.org/)
-[![pre-commit](https://img.shields.io/github/actions/workflow/status/thegamecracks/python-template/pre-commit.yml?style=flat-square&logo=precommit&label=pre-commit)](https://prek.j178.dev/)
-[![zizmor](https://img.shields.io/github/actions/workflow/status/thegamecracks/python-template/zizmor.yml?style=flat-square&logo=githubactions&label=zizmor)](https://docs.zizmor.sh/)
+[![Tests workflow status](https://img.shields.io/github/actions/workflow/status/thegamecracks/python-template/pytest.yml?style=flat-square&logo=pytest&label=tests)](https://docs.pytest.org/)
+[![pre-commit workflow status](https://img.shields.io/github/actions/workflow/status/thegamecracks/python-template/pre-commit.yml?style=flat-square&logo=precommit&label=pre-commit)](https://prek.j178.dev/)
+[![zizmor workflow status](https://img.shields.io/github/actions/workflow/status/thegamecracks/python-template/zizmor.yml?style=flat-square&logo=githubactions&label=zizmor)](https://docs.zizmor.sh/)
 
 <!--
 [pypi-badge]: https://img.shields.io/pypi/v/python-template?style=flat-square&logo=pypi
