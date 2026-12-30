@@ -98,18 +98,7 @@ If you plan on publishing your app or library on PyPI, I suggest bumping and
 tagging the version locally:
 
 ```bash
-uv version 1.0.0  # or --bump <major|minor|patch>
-git add pyproject.toml uv.lock CHANGELOG.md
-git commit -m "build: bump version to 1.0.0"
-git tag v1.0.0
-git push
-git push --tags  # triggers release.yml workflow
-```
-
-Alternatively, use [just](https://just.systems/man/en/) to prepare the release:
-
-```bash
-just release 1.0.0  # or --bump <major|minor|patch>
+uv run scripts/release.py 1.0.0  # or major/minor/patch
 # [main 8c8ddf2] build: bump version to 1.0.0
 #  3 files changed, 6 insertions(+), 3 deletions(-)
 #
@@ -117,6 +106,16 @@ just release 1.0.0  # or --bump <major|minor|patch>
 #
 #   git push
 #   git push --tags
+```
+
+The helper script is equivalent to the following:
+
+```bash
+# edit CHANGELOG.md with [1.0.0] - today
+uv version 1.0.0
+git add pyproject.toml uv.lock CHANGELOG.md
+git commit -m "build: bump version to 1.0.0"
+git tag v1.0.0
 ```
 
 See
@@ -196,6 +195,10 @@ CHANGELOG.md is used for automatic GitHub releases. When you push a `v*` tag, it
 triggers the [release.yml](.github/workflows/release.yml) workflow which builds
 and tests the package, publishes to PyPI, and extracts content from the
 corresponding CHANGELOG.md entry to create a GitHub release.
+
+The `uv run scripts/release.py` script automates the version heading and links
+in CHANGELOG.md so you only need to add stuff to the `[Unreleased]` section and
+then run the script when you want your release.
 
 If you don't want this, you can remove the `validate-changelog` and
 `create-release` jobs in [release.yml](.github/workflows/release.yml).
