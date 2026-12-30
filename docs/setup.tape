@@ -20,10 +20,10 @@ Set MarginFill "#1e1e2e"
 Set Margin 20
 
 Hide
-Type "export PS1='$ '" Enter
-Type "export UV_LINK_MODE=copy" Enter
-Type "rm -rf /tmp/python-template && cd /tmp" Enter
-Type "clear" Enter
+Type@0ms "export PS1='$ '" Enter
+Type@0ms "export UV_LINK_MODE=copy" Enter
+Type@0ms "rm -rf /tmp/python-template && cd /tmp" Enter
+Type@0ms "clear" Enter
 Show
 
 Sleep 1s
