@@ -144,4 +144,7 @@ whole-words = true
 # https://docs.astral.sh/uv/reference/settings/
 [tool.uv]
 exclude-newer = "7 days"
-exclude-newer-package = { uv-build = "3 days" }
+# exclude-newer-package = {
+#     tqdm = "1 day",     # lower cooldown to a date/duration
+#     markupsafe = false, # ignore cooldown for this package
+# }
