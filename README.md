@@ -104,8 +104,7 @@ uv run scripts/release.py 1.0.0  # or major/minor/patch
 #
 # Release v1.0.0 is committed and tagged. Push it with:
 #
-#   git push
-#   git push --tags
+#   git push --atomic origin main v1.0.0
 ```
 
 The helper script is equivalent to the following:
