@@ -52,6 +52,7 @@ My best practices for modern Python projects!
     - [Conventional commits](#conventional-commits)
     - [Changelog-based releases](#changelog-based-releases)
     - [Wrapping long paragraphs](#wrapping-long-paragraphs)
+    - [AI usage policy](#ai-usage-policy)
   - [Setting up pre-commit](#setting-up-pre-commit)
   - [How do I bump my dependencies?](#how-do-i-bump-my-dependencies)
   - [Creating from scratch](#creating-from-scratch)
@@ -209,6 +210,14 @@ If you don't want this, you can remove the `validate-changelog` and
 `[tool.rumdl]` has `line-length = 80` to enforce line length in Markdown files,
 and `[tool.rumdl.MD013]` has `reflow = true` set to auto-wrap paragraphs. If you
 want rumdl to be less opinionated, increase the line length and disable reflow.
+
+### AI usage policy
+
+CONTRIBUTING.md has an [AI usage](CONTRIBUTING.md#ai-usage) policy that permits
+AI assistance and even autonomous issues and pull requests, as long as that AI
+use is disclosed and the contributor is responsible for their submissions. If
+you want, you can change it to forbid autonomous submissions, or ban AI
+assistance entirely.
 
 ## Setting up pre-commit
 
