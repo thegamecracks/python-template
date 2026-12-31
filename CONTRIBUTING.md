@@ -53,10 +53,25 @@ and `docs: document release steps`.
 
 ## Changelogs
 
-User-facing changes should be recorded in [CHANGELOG.md](CHANGELOG.md) under the
-`[Unreleased]` heading. Examples include new application behaviour, public APIs,
-and documentation. Skip internal or contributor-only changes like refactors and
-CI.
+Record user-visible changes in [CHANGELOG.md](CHANGELOG.md) under the
+`[Unreleased]` heading. A change is user-visible when someone using the project
+would notice it or rely on it, such as:
+
+- new features, commands, or options
+- additions, changes, or removals in the public API
+- bug fixes that change behaviour
+- documentation that users follow (e.g. installation or configuration)
+
+Skip changes that only affect development or maintenance, such as:
+
+- internal refactors and code cleanup with no behaviour change
+- tests, CI, and build configuration
+- dependency updates, unless they change user-visible behaviour
+- contributor documentation like `CONTRIBUTING.md`
+- typo fixes, comments, and formatting
+
+Describe the effect on users rather than the implementation. If an existing
+`[Unreleased]` entry already covers the change, update that instead.
 
 ## Dependency management
 
