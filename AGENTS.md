@@ -13,6 +13,9 @@ troubleshooting Markdown, link, or hook tooling, read the
 
 ## Workflow
 
+Before setting up the environment, changing dependencies, or cutting a release,
+follow [CONTRIBUTING.md](CONTRIBUTING.md).
+
 When changing user-visible behaviour, record the change under `[Unreleased]` in
 `CHANGELOG.md` following the criteria in
 [CONTRIBUTING.md](CONTRIBUTING.md#changelogs).
