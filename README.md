@@ -19,21 +19,29 @@ My best practices for modern Python projects!
 
 ## Features
 
+### Python
+
 - Project management with [uv](https://docs.astral.sh/uv/)
 - Strict linting with [Ruff](https://docs.astral.sh/ruff/)
 - Type checking with [ty](https://docs.astral.sh/ty/)
 - Test suite with [pytest](https://docs.pytest.org/en/stable/)
 - Code coverage with [Coverage.py](https://coverage.readthedocs.io/en/latest/)
+
+### pre-commit
+
 - pre-commit hooks using [prek](https://prek.j178.dev/)
-- Dependency updates with [Dependabot](.github/dependabot.yml)
-- CI/CD security scanning with [zizmor](https://docs.zizmor.sh/)
-- Markdown formatting with [rumdl](https://rumdl.dev/)
-- Table of contents with [md-toc](https://github.com/frnmst/md-toc)
-- Link checking with [lychee](https://lychee.cli.rs/)
 - Conventional commits with
   [conventional-pre-commit](https://github.com/compilerla/conventional-pre-commit)
-- Tagged publishing and releases with
-  [Keep a Changelog](#changelog-based-releases)
+- Link checking with [lychee](https://lychee.cli.rs/)
+- Markdown formatting with [rumdl](https://rumdl.dev/)
+- Spell checking with [crate-ci/typos](https://github.com/crate-ci/typos)
+- Table of contents with [md-toc](https://github.com/frnmst/md-toc)
+
+### CI/CD
+
+- Dependency updates with [Dependabot](.github/dependabot.yml)
+- Security scanning with [zizmor](https://docs.zizmor.sh/)
+- Tagged publishing and [Changelog-based releases](#changelog-based-releases)
 
 ## Table of contents
 
@@ -41,6 +49,9 @@ My best practices for modern Python projects!
 
 - [python-template](#python-template)
   - [Features](#features)
+    - [Python](#python)
+    - [pre-commit](#pre-commit)
+    - [CI/CD](#cicd)
   - [Table of contents](#table-of-contents)
   - [Getting started](#getting-started)
   - [Running tests](#running-tests)
